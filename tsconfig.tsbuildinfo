@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/supabase.ts","./src/types.ts","./src/vite-env.d.ts","./src/components/auth.tsx","./src/components/setupscreen.tsx","./src/components/taskeditor.tsx","./src/components/taskrow.tsx","./src/lib/date.ts","./src/lib/notifications.ts","./vite.config.ts"],"version":"5.9.3"}
